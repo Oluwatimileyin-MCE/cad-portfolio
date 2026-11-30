@@ -92,5 +92,5 @@ Openings are sized to pass standard plug overmolds.
 - Tray and lid: ASA (outdoor use) or PETG. Gasket: TPU 95A.
 - General tolerance +/-0.2 mm (FDM). Press-fit clearances 0.2 mm, sliding clearances 0.3 mm.
 - Orientation: tray feet down and open side up; lid outer face on the bed; gasket flat. No supports.
-- Layer height 0.2 mm, 0.4 mm nozzle, 4 perimeters, 40 % infill (gasket: 3 perimeters, 100 % infill).
+- Layer height 0.15 mm, 0.4 mm nozzle, 4 perimeters, 40 % infill (gasket: 3 perimeters, 100 % infill).
 - Solid-model mass: 49.2 g tray, 10.8 g lid, 0.9 g gasket in ASA and TPU (60.9 g); 72.2 g with PETG.

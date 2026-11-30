@@ -97,13 +97,31 @@ All results: [`data/design_checks.csv`](data/design_checks.csv).
 | | Base tray and lid | Gasket |
 |---|---|---|
 | Material | ASA (outdoor) or PETG | TPU 95A |
-| Nozzle / layer | 0.4 mm / 0.2 mm | 0.4 mm / 0.2 mm |
+| Nozzle / layer | 0.4 mm / 0.15 mm | 0.4 mm / 0.15 mm |
 | Perimeters / infill | 4 / 40 % | 3 / 100 % |
 | Temperatures | ASA 245-260 C nozzle, 95-105 C bed; PETG 235-245 C, 75-85 C | 220-235 C nozzle, 40-60 C bed |
 | Orientation | Tray: feet down, open side up. Lid: outer face on the bed (STL already flipped) | Flat |
 | Supports | None | None |
 
 Print files are in [`print/`](print/), one STL per part, already in print orientation.
+
+### Print simulation
+
+Layer-by-layer additive simulation in Autodesk Fusion (Manufacture workspace), from the first layer to the finished parts.
+
+| | |
+|---|---|
+| Setup | Base tray and front lid on one build plate |
+| Printer | Geeetech FFF printer, 0.4 mm nozzle, 220 x 220 mm bed |
+| Material profile | PETG (Direct Drive) |
+| Layer height | 0.15 mm |
+| Layers | 220 (33.05 mm build height) |
+| Orientation | Tray feet down, lid outer face on the bed |
+| Supports | None |
+
+Video: [`docs/simulation/orange_pi_zero_printing_simulation.mp4`](docs/simulation/orange_pi_zero_printing_simulation.mp4)
+
+The toolpath colours are outer perimeter (red), inner perimeter (green), infill (orange) and bridge (yellow).
 
 ## 7. Assembly
 
