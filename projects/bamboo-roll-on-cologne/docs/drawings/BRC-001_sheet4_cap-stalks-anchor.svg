@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="3.2" markerHeight="2.0" orient="auto-start-reverse"><path d="M0,0 L10,3 L0,6 z" fill="#111"/></marker><pattern id="h-glass" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#1f8a6a" stroke-width="0.45"/></pattern><pattern id="h-insert" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#7a4bb3" stroke-width="0.45"/></pattern><pattern id="h-ball" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#444444" stroke-width="0.45"/></pattern><pattern id="h-cap" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#c4661b" stroke-width="0.45"/></pattern><pattern id="h-oring" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#222222" stroke-width="0.45"/></pattern><pattern id="h-anchor" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#2c6db5" stroke-width="0.45"/></pattern><pattern id="h-pine" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#b07d2b" stroke-width="0.45"/></pattern></defs>
+<rect width="420" height="297" fill="#fff"/><rect x="10" y="10" width="400" height="277" fill="none" stroke="#111" stroke-width="0.7"/>
+<path d="M112.500,252.900 L114.600,255.000 L118.500,255.000 L118.500,215.400 L120.300,215.400 L120.300,209.400 L118.500,209.400 L118.500,158.400 L118.398,157.624 L118.098,156.900 L117.621,156.279 L117.000,155.802 L116.276,155.502 L115.500,155.400 L75.000,155.400 L75.000,167.400 L112.500,167.400 L112.500,241.800 L114.000,241.800 L114.000,248.400 L112.500,248.400 Z" fill="url(#h-cap)" stroke="none"/>
+<path d="M112.500,252.900 L114.600,255.000 M114.600,255.000 L118.500,255.000 M118.500,255.000 L118.500,215.400 M118.500,215.400 L120.300,215.400 M120.300,215.400 L120.300,209.400 M120.300,209.400 L118.500,209.400 M118.500,209.400 L118.500,158.400 M118.500,158.400 L118.398,157.624 M118.398,157.624 L118.098,156.900 M118.098,156.900 L117.621,156.279 M117.621,156.279 L117.000,155.802 M117.000,155.802 L116.276,155.502 M116.276,155.502 L115.500,155.400 M115.500,155.400 L75.000,155.400 M75.000,167.400 L112.500,167.400 M112.500,167.400 L112.500,241.800 M112.500,241.800 L114.000,241.800 M114.000,241.800 L114.000,248.400 M114.000,248.400 L112.500,248.400 M112.500,248.400 L112.500,252.900" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M37.500,252.900 L35.400,255.000 L31.500,255.000 L31.500,215.400 L29.700,215.400 L29.700,209.400 L31.500,209.400 L31.500,158.400 L31.602,157.624 L31.902,156.900 L32.379,156.279 L33.000,155.802 L33.724,155.502 L34.500,155.400 L75.000,155.400 L75.000,167.400 L37.500,167.400 L37.500,241.800 L36.000,241.800 L36.000,248.400 L37.500,248.400 Z" fill="url(#h-cap)" stroke="none"/>
+<path d="M37.500,252.900 L35.400,255.000 M35.400,255.000 L31.500,255.000 M31.500,255.000 L31.500,215.400 M31.500,215.400 L29.700,215.400 M29.700,215.400 L29.700,209.400 M29.700,209.400 L31.500,209.400 M31.500,209.400 L31.500,158.400 M31.500,158.400 L31.602,157.624 M31.602,157.624 L31.902,156.900 M31.902,156.900 L32.379,156.279 M32.379,156.279 L33.000,155.802 M33.000,155.802 L33.724,155.502 M33.724,155.502 L34.500,155.400 M34.500,155.400 L75.000,155.400 M75.000,167.400 L37.500,167.400 M37.500,167.400 L37.500,241.800 M37.500,241.800 L36.000,241.800 M36.000,241.800 L36.000,248.400 M36.000,248.400 L37.500,248.400 M37.500,248.400 L37.500,252.900" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="75.000" y1="263.400" x2="75.000" y2="146.400" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="30.400" y1="255.000" x2="16.500" y2="255.000" stroke="#111" stroke-width="0.15"/>
+<line x1="30.400" y1="155.400" x2="16.500" y2="155.400" stroke="#111" stroke-width="0.15"/>
+<line x1="18.000" y1="255.000" x2="18.000" y2="155.400" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="16.80" y="205.20" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 16.80 205.20)">33.2</text>
+<line x1="31.500" y1="156.400" x2="31.500" y2="143.400" stroke="#111" stroke-width="0.15"/>
+<line x1="118.500" y1="156.400" x2="118.500" y2="143.400" stroke="#111" stroke-width="0.15"/>
+<line x1="31.500" y1="144.900" x2="118.500" y2="144.900" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="75.00" y="143.70" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D29.0</text>
+<line x1="29.700" y1="210.400" x2="29.700" y2="195.900" stroke="#111" stroke-width="0.15"/>
+<line x1="120.300" y1="210.400" x2="120.300" y2="195.900" stroke="#111" stroke-width="0.15"/>
+<line x1="29.700" y1="197.400" x2="120.300" y2="197.400" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="75.00" y="196.20" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D30.2 node</text>
+<line x1="37.500" y1="166.400" x2="37.500" y2="186.900" stroke="#111" stroke-width="0.15"/>
+<line x1="112.500" y1="166.400" x2="112.500" y2="186.900" stroke="#111" stroke-width="0.15"/>
+<line x1="37.500" y1="185.400" x2="112.500" y2="185.400" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="75.00" y="184.20" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D25.0 bore</text>
+<line x1="36.000" y1="242.800" x2="36.000" y2="231.300" stroke="#111" stroke-width="0.15"/>
+<line x1="114.000" y1="242.800" x2="114.000" y2="231.300" stroke="#111" stroke-width="0.15"/>
+<line x1="36.000" y1="232.800" x2="114.000" y2="232.800" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="75.00" y="231.60" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D26.0 groove</text>
+<line x1="113.300" y1="248.400" x2="139.500" y2="248.400" stroke="#111" stroke-width="0.15"/>
+<line x1="117.500" y1="241.800" x2="139.500" y2="241.800" stroke="#111" stroke-width="0.15"/>
+<line x1="138.000" y1="248.400" x2="138.000" y2="241.800" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="136.80" y="245.10" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 136.80 245.10)">groove 2.2</text>
+<line x1="117.500" y1="167.400" x2="138.000" y2="167.400" stroke="#111" stroke-width="0.15"/>
+<line x1="117.500" y1="155.400" x2="138.000" y2="155.400" stroke="#111" stroke-width="0.15"/>
+<line x1="136.500" y1="167.400" x2="136.500" y2="155.400" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="135.30" y="161.40" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 135.30 161.40)">4.0 top</text>
+<line x1="119.300" y1="215.400" x2="154.500" y2="215.400" stroke="#111" stroke-width="0.15"/>
+<line x1="119.300" y1="209.400" x2="154.500" y2="209.400" stroke="#111" stroke-width="0.15"/>
+<line x1="153.000" y1="215.400" x2="153.000" y2="209.400" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="151.80" y="212.40" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 151.80 212.40)">node 2.0</text>
+<text x="75.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 4 - BAMBOO CAP (SECTION)</text>
+<path d="M215.000,255.000 L220.000,255.000 L220.000,238.000 L220.900,238.000 L220.900,236.000 L220.000,236.000 L220.000,220.000 L220.900,220.000 L220.900,218.000 L220.000,218.000 L220.000,202.000 L220.900,202.000 L220.900,200.000 L220.000,200.000 L220.000,184.000 L220.900,184.000 L220.900,182.000 L220.000,182.000 L220.000,166.000 L220.900,166.000 L220.900,164.000 L220.000,164.000 L220.000,155.000 L218.600,153.000 L215.000,153.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M215.000,255.000 L220.000,255.000 M220.000,255.000 L220.000,238.000 M220.000,238.000 L220.900,238.000 M220.900,238.000 L220.900,236.000 M220.900,236.000 L220.000,236.000 M220.000,236.000 L220.000,220.000 M220.000,220.000 L220.900,220.000 M220.900,220.000 L220.900,218.000 M220.900,218.000 L220.000,218.000 M220.000,218.000 L220.000,202.000 M220.000,202.000 L220.900,202.000 M220.900,202.000 L220.900,200.000 M220.900,200.000 L220.000,200.000 M220.000,200.000 L220.000,184.000 M220.000,184.000 L220.900,184.000 M220.900,184.000 L220.900,182.000 M220.900,182.000 L220.000,182.000 M220.000,182.000 L220.000,166.000 M220.000,166.000 L220.900,166.000 M220.900,166.000 L220.900,164.000 M220.900,164.000 L220.000,164.000 M220.000,164.000 L220.000,155.000 M220.000,155.000 L218.600,153.000 M218.600,153.000 L215.000,153.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215.000,255.000 L210.000,255.000 L210.000,238.000 L209.100,238.000 L209.100,236.000 L210.000,236.000 L210.000,220.000 L209.100,220.000 L209.100,218.000 L210.000,218.000 L210.000,202.000 L209.100,202.000 L209.100,200.000 L210.000,200.000 L210.000,184.000 L209.100,184.000 L209.100,182.000 L210.000,182.000 L210.000,166.000 L209.100,166.000 L209.100,164.000 L210.000,164.000 L210.000,155.000 L211.400,153.000 L215.000,153.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M215.000,255.000 L210.000,255.000 M210.000,255.000 L210.000,238.000 M210.000,238.000 L209.100,238.000 M209.100,238.000 L209.100,236.000 M209.100,236.000 L210.000,236.000 M210.000,236.000 L210.000,220.000 M210.000,220.000 L209.100,220.000 M209.100,220.000 L209.100,218.000 M209.100,218.000 L210.000,218.000 M210.000,218.000 L210.000,202.000 M210.000,202.000 L209.100,202.000 M209.100,202.000 L209.100,200.000 M209.100,200.000 L210.000,200.000 M210.000,200.000 L210.000,184.000 M210.000,184.000 L209.100,184.000 M209.100,184.000 L209.100,182.000 M209.100,182.000 L210.000,182.000 M210.000,182.000 L210.000,166.000 M210.000,166.000 L209.100,166.000 M209.100,166.000 L209.100,164.000 M209.100,164.000 L210.000,164.000 M210.000,164.000 L210.000,155.000 M210.000,155.000 L211.400,153.000 M211.400,153.000 L215.000,153.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202.046,255.000 L207.046,255.000 L207.046,242.000 L207.946,242.000 L207.946,240.000 L207.046,240.000 L207.046,224.000 L207.946,224.000 L207.946,222.000 L207.046,222.000 L207.046,206.000 L207.946,206.000 L207.946,204.000 L207.046,204.000 L207.046,188.000 L207.946,188.000 L207.946,186.000 L207.046,186.000 L207.046,171.000 L205.646,169.000 L202.046,169.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M202.046,255.000 L207.046,255.000 M207.046,255.000 L207.046,242.000 M207.046,242.000 L207.946,242.000 M207.946,242.000 L207.946,240.000 M207.946,240.000 L207.046,240.000 M207.046,240.000 L207.046,224.000 M207.046,224.000 L207.946,224.000 M207.946,224.000 L207.946,222.000 M207.946,222.000 L207.046,222.000 M207.046,222.000 L207.046,206.000 M207.046,206.000 L207.946,206.000 M207.946,206.000 L207.946,204.000 M207.946,204.000 L207.046,204.000 M207.046,204.000 L207.046,188.000 M207.046,188.000 L207.946,188.000 M207.946,188.000 L207.946,186.000 M207.946,186.000 L207.046,186.000 M207.046,186.000 L207.046,171.000 M207.046,171.000 L205.646,169.000 M205.646,169.000 L202.046,169.000 M202.046,169.000 L202.046,255.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M202.046,255.000 L197.046,255.000 L197.046,242.000 L196.146,242.000 L196.146,240.000 L197.046,240.000 L197.046,224.000 L196.146,224.000 L196.146,222.000 L197.046,222.000 L197.046,206.000 L196.146,206.000 L196.146,204.000 L197.046,204.000 L197.046,188.000 L196.146,188.000 L196.146,186.000 L197.046,186.000 L197.046,171.000 L198.446,169.000 L202.046,169.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M202.046,255.000 L197.046,255.000 M197.046,255.000 L197.046,242.000 M197.046,242.000 L196.146,242.000 M196.146,242.000 L196.146,240.000 M196.146,240.000 L197.046,240.000 M197.046,240.000 L197.046,224.000 M197.046,224.000 L196.146,224.000 M196.146,224.000 L196.146,222.000 M196.146,222.000 L197.046,222.000 M197.046,222.000 L197.046,206.000 M197.046,206.000 L196.146,206.000 M196.146,206.000 L196.146,204.000 M196.146,204.000 L197.046,204.000 M197.046,204.000 L197.046,188.000 M197.046,188.000 L196.146,188.000 M196.146,188.000 L196.146,186.000 M196.146,186.000 L197.046,186.000 M197.046,186.000 L197.046,171.000 M197.046,171.000 L198.446,169.000 M198.446,169.000 L202.046,169.000 M202.046,169.000 L202.046,255.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227.954,255.000 L232.954,255.000 L232.954,234.000 L233.854,234.000 L233.854,232.000 L232.954,232.000 L232.954,216.000 L233.854,216.000 L233.854,214.000 L232.954,214.000 L232.954,198.000 L233.854,198.000 L233.854,196.000 L232.954,196.000 L232.954,187.000 L231.554,185.000 L227.954,185.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M227.954,255.000 L232.954,255.000 M232.954,255.000 L232.954,234.000 M232.954,234.000 L233.854,234.000 M233.854,234.000 L233.854,232.000 M233.854,232.000 L232.954,232.000 M232.954,232.000 L232.954,216.000 M232.954,216.000 L233.854,216.000 M233.854,216.000 L233.854,214.000 M233.854,214.000 L232.954,214.000 M232.954,214.000 L232.954,198.000 M232.954,198.000 L233.854,198.000 M233.854,198.000 L233.854,196.000 M233.854,196.000 L232.954,196.000 M232.954,196.000 L232.954,187.000 M232.954,187.000 L231.554,185.000 M231.554,185.000 L227.954,185.000 M227.954,185.000 L227.954,255.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M227.954,255.000 L222.954,255.000 L222.954,234.000 L222.054,234.000 L222.054,232.000 L222.954,232.000 L222.954,216.000 L222.054,216.000 L222.054,214.000 L222.954,214.000 L222.954,198.000 L222.054,198.000 L222.054,196.000 L222.954,196.000 L222.954,187.000 L224.354,185.000 L227.954,185.000 Z" fill="#f1e4b8" stroke="none"/>
+<path d="M227.954,255.000 L222.954,255.000 M222.954,255.000 L222.954,234.000 M222.954,234.000 L222.054,234.000 M222.054,234.000 L222.054,232.000 M222.054,232.000 L222.954,232.000 M222.954,232.000 L222.954,216.000 M222.954,216.000 L222.054,216.000 M222.054,216.000 L222.054,214.000 M222.054,214.000 L222.954,214.000 M222.954,214.000 L222.954,198.000 M222.954,198.000 L222.054,198.000 M222.054,198.000 L222.054,196.000 M222.054,196.000 L222.954,196.000 M222.954,196.000 L222.954,187.000 M222.954,187.000 L224.354,185.000 M224.354,185.000 L227.954,185.000 M227.954,185.000 L227.954,255.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="230.000" y1="255.000" x2="244.500" y2="255.000" stroke="#111" stroke-width="0.15"/>
+<line x1="220.000" y1="153.000" x2="244.500" y2="153.000" stroke="#111" stroke-width="0.15"/>
+<line x1="243.000" y1="255.000" x2="243.000" y2="153.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="241.80" y="204.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 241.80 204.00)">51.0 (A)</text>
+<line x1="192.000" y1="255.000" x2="179.500" y2="255.000" stroke="#111" stroke-width="0.15"/>
+<line x1="198.200" y1="169.000" x2="179.500" y2="169.000" stroke="#111" stroke-width="0.15"/>
+<line x1="181.000" y1="255.000" x2="181.000" y2="169.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="179.80" y="212.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 179.80 212.00)">43.0 (B)</text>
+<line x1="234.000" y1="255.000" x2="253.500" y2="255.000" stroke="#111" stroke-width="0.15"/>
+<line x1="230.000" y1="185.000" x2="253.500" y2="185.000" stroke="#111" stroke-width="0.15"/>
+<line x1="252.000" y1="255.000" x2="252.000" y2="185.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="250.80" y="220.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 250.80 220.00)">35.0 (C)</text>
+<line x1="210.000" y1="154.000" x2="210.000" y2="143.500" stroke="#111" stroke-width="0.15"/>
+<line x1="220.000" y1="154.000" x2="220.000" y2="143.500" stroke="#111" stroke-width="0.15"/>
+<line x1="210.000" y1="145.000" x2="220.000" y2="145.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="222.50" y="146.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">D5.0</text>
+<text x="215.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 6 - BAMBOO STALKS</text>
+<text x="215.00" y="29.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">Nodes D5.9 x 1.0 wide, top chamfer 1.0 x 0.7</text>
+<path d="M301.000,90.000 L379.000,90.000 L382.000,87.000 L382.000,33.000 L379.000,30.000 L375.700,30.000 L375.700,54.000 L345.100,54.000 L345.100,30.000 L301.000,30.000 L298.000,33.000 L298.000,87.000 Z" fill="url(#h-anchor)" stroke="none"/>
+<path d="M301.000,90.000 L379.000,90.000 M379.000,90.000 L382.000,87.000 M382.000,87.000 L382.000,33.000 M382.000,33.000 L379.000,30.000 M379.000,30.000 L375.700,30.000 M375.700,30.000 L375.700,54.000 M375.700,54.000 L345.100,54.000 M345.100,54.000 L345.100,30.000 M345.100,30.000 L301.000,30.000 M301.000,30.000 L298.000,33.000 M298.000,33.000 L298.000,87.000 M298.000,87.000 L301.000,90.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="381.000" y1="90.000" x2="398.500" y2="90.000" stroke="#111" stroke-width="0.15"/>
+<line x1="381.000" y1="30.000" x2="398.500" y2="30.000" stroke="#111" stroke-width="0.15"/>
+<line x1="397.000" y1="90.000" x2="397.000" y2="30.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="395.80" y="60.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 395.80 60.00)">10.0</text>
+<line x1="298.000" y1="89.000" x2="298.000" y2="115.500" stroke="#111" stroke-width="0.15"/>
+<line x1="382.000" y1="89.000" x2="382.000" y2="115.500" stroke="#111" stroke-width="0.15"/>
+<line x1="298.000" y1="114.000" x2="382.000" y2="114.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="340.00" y="112.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D14.0</text>
+<line x1="346.100" y1="54.000" x2="284.500" y2="54.000" stroke="#111" stroke-width="0.15"/>
+<line x1="302.000" y1="30.000" x2="284.500" y2="30.000" stroke="#111" stroke-width="0.15"/>
+<line x1="286.000" y1="54.000" x2="286.000" y2="30.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="284.80" y="42.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 284.80 42.00)">4.0 deep</text>
+<text x="340.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 7 - ANCHOR</text>
+<text x="340.00" y="29.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">Section through socket A</text>
+<circle cx="340.000" cy="175.000" r="42.000" fill="#fff" stroke="#111" stroke-width="0.35"/>
+<circle cx="340.000" cy="154.600" r="15.300" fill="#dfe9f7" stroke="#111" stroke-width="0.35"/>
+<circle cx="322.333" cy="185.200" r="15.300" fill="#dfe9f7" stroke="#111" stroke-width="0.35"/>
+<circle cx="357.667" cy="185.200" r="15.300" fill="#dfe9f7" stroke="#111" stroke-width="0.35"/>
+<circle cx="340.000" cy="175.000" r="20.400" fill="none" stroke="#111" stroke-width="0.2" stroke-dasharray="2 1"/>
+<line x1="286.000" y1="175.000" x2="394.000" y2="175.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="340.000" y1="229.000" x2="340.000" y2="121.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="298.000" y1="174.000" x2="298.000" y2="233.500" stroke="#111" stroke-width="0.15"/>
+<line x1="382.000" y1="174.000" x2="382.000" y2="233.500" stroke="#111" stroke-width="0.15"/>
+<line x1="298.000" y1="232.000" x2="382.000" y2="232.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="340.00" y="230.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D14.0</text>
+<line x1="368.467" y1="196.000" x2="372.000" y2="196.000" stroke="#111" stroke-width="0.2"/>
+<circle cx="368.47" cy="196.00" r="0.5" fill="#111"/>
+<text x="373.20" y="197.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">3 x D5.1 sockets</text>
+<text x="372.00" y="200.00" font-size="2.6" text-anchor="start" font-weight="normal" fill="#111">on D6.8 pitch circle</text>
+<text x="340.00" y="130.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">PLAN VIEW</text>
+<text x="235.00" y="205.00" font-size="3.1999999999999997" text-anchor="start" font-weight="bold" fill="#111">NOTES</text>
+<text x="235.00" y="209.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">1. Cap: Moso bamboo culm, 2.0 mm wall, mass 5.3 g.</text>
+<text x="235.00" y="214.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">2. Stalks: bamboo, D5.0; lower 4.0 mm sits in anchor sockets.</text>
+<text x="235.00" y="218.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">3. Anchor: soda-lime glass, 2.8 g; the stalk bundle passes</text>
+<text x="235.00" y="223.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    the D16.0 neck (bundle envelope D12.8).</text>
+<text x="235.00" y="227.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">4. Tolerances: +-0.1 mm unless stated.</text>
+<g stroke="#111" stroke-width="0.4" fill="none"><rect x="230" y="247" width="180" height="40"/><line x1="230" y1="265" x2="410" y2="265"/><line x1="230" y1="276" x2="410" y2="276"/><line x1="290" y1="265" x2="290" y2="287"/><line x1="335" y1="265" x2="335" y2="287"/><line x1="370" y1="265" x2="370" y2="287"/></g>
+<text x="233" y="254" font-size="5.2" font-weight="bold" fill="#111">BAMBOO ROLL-ON COLOGNE BOTTLE</text>
+<text x="233" y="262" font-size="3.6" font-weight="normal" fill="#111">ITEMS 4, 6, 7 - BAMBOO CAP, STALKS, STALK ANCHOR</text>
+<text x="233" y="270" font-size="2.2" font-weight="normal" fill="#111">Drawing no.</text>
+<text x="233" y="274.5" font-size="3.4" font-weight="bold" fill="#111">BRC-001-S4</text>
+<text x="293" y="270" font-size="2.2" font-weight="normal" fill="#111">Scale</text>
+<text x="293" y="274.5" font-size="3.4" font-weight="normal" fill="#111">3:1 / 2:1 / 6:1</text>
+<text x="338" y="270" font-size="2.2" font-weight="normal" fill="#111">Sheet</text>
+<text x="338" y="274.5" font-size="3.4" font-weight="normal" fill="#111">4 of 5</text>
+<text x="373" y="270" font-size="2.2" font-weight="normal" fill="#111">Revision</text>
+<text x="373" y="274.5" font-size="3.4" font-weight="normal" fill="#111">A</text>
+<text x="233" y="281" font-size="2.6" font-weight="normal" fill="#111">Units: mm | Third-angle projection</text>
+<text x="293" y="281" font-size="2.6" font-weight="normal" fill="#111">Drawn: O. Oluleye</text>
+<text x="338" y="281" font-size="2.6" font-weight="normal" fill="#111">Date: 28 Nov 2026</text>
+<text x="373" y="281" font-size="2.6" font-weight="normal" fill="#111">Tol: see notes</text>
+<text x="233" y="285.5" font-size="2.2" font-weight="normal" fill="#111">Oluwatimileyin Oluleye - CAD Designer</text>
+</svg>

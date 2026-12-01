@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="3.2" markerHeight="2.0" orient="auto-start-reverse"><path d="M0,0 L10,3 L0,6 z" fill="#111"/></marker><pattern id="h-glass" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#1f8a6a" stroke-width="0.45"/></pattern><pattern id="h-insert" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#7a4bb3" stroke-width="0.45"/></pattern><pattern id="h-ball" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#444444" stroke-width="0.45"/></pattern><pattern id="h-cap" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#c4661b" stroke-width="0.45"/></pattern><pattern id="h-oring" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#222222" stroke-width="0.45"/></pattern><pattern id="h-anchor" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#2c6db5" stroke-width="0.45"/></pattern><pattern id="h-pine" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#b07d2b" stroke-width="0.45"/></pattern></defs>
+<rect width="420" height="297" fill="#fff"/><rect x="10" y="10" width="400" height="277" fill="none" stroke="#111" stroke-width="0.7"/>
+<path d="M40.000,262.000 L49.400,262.000 L49.400,86.000 L150.600,86.000 L150.600,262.000 L160.000,262.000 L160.000,76.000 L40.000,76.000 Z" fill="url(#h-pine)" stroke="none"/>
+<path d="M40.000,262.000 L49.400,262.000 M49.400,262.000 L49.400,86.000 M49.400,86.000 L150.600,86.000 M150.600,86.000 L150.600,262.000 M150.600,262.000 L160.000,262.000 M160.000,262.000 L160.000,76.000 M160.000,76.000 L40.000,76.000 M40.000,76.000 L40.000,262.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100.000" y1="270.000" x2="100.000" y2="70.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="41.000" y1="262.000" x2="24.500" y2="262.000" stroke="#111" stroke-width="0.15"/>
+<line x1="41.000" y1="76.000" x2="24.500" y2="76.000" stroke="#111" stroke-width="0.15"/>
+<line x1="26.000" y1="262.000" x2="26.000" y2="76.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="24.80" y="169.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 24.80 169.00)">93.0</text>
+<line x1="40.000" y1="77.000" x2="40.000" y2="64.500" stroke="#111" stroke-width="0.15"/>
+<line x1="160.000" y1="77.000" x2="160.000" y2="64.500" stroke="#111" stroke-width="0.15"/>
+<line x1="40.000" y1="66.000" x2="160.000" y2="66.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="100.00" y="64.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">60.0</text>
+<line x1="49.400" y1="85.000" x2="49.400" y2="99.500" stroke="#111" stroke-width="0.15"/>
+<line x1="150.600" y1="85.000" x2="150.600" y2="99.500" stroke="#111" stroke-width="0.15"/>
+<line x1="49.400" y1="98.000" x2="150.600" y2="98.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="100.00" y="96.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">50.6 cavity</text>
+<line x1="159.000" y1="86.000" x2="173.500" y2="86.000" stroke="#111" stroke-width="0.15"/>
+<line x1="159.000" y1="76.000" x2="173.500" y2="76.000" stroke="#111" stroke-width="0.15"/>
+<line x1="172.000" y1="86.000" x2="172.000" y2="76.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="170.80" y="81.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 170.80 81.00)">5.0</text>
+<line x1="151.600" y1="262.000" x2="122.500" y2="262.000" stroke="#111" stroke-width="0.15"/>
+<line x1="151.600" y1="86.000" x2="122.500" y2="86.000" stroke="#111" stroke-width="0.15"/>
+<line x1="124.000" y1="262.000" x2="124.000" y2="86.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="122.80" y="174.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 122.80 174.00)">88.0 inside</text>
+<text x="100.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 9 - LID (SECTION)</text>
+<text x="100.00" y="29.00" font-size="2.4" text-anchor="middle" font-weight="normal" fill="#111">Front face engraved 0.5 deep: emblem, BAMBOO, ROLL-ON COLOGNE</text>
+<path d="M281.000,110.000 L389.000,110.000 L389.000,66.800 L380.000,66.800 L380.000,56.000 L367.400,56.000 L367.400,95.600 L302.600,95.600 L302.600,56.000 L290.000,56.000 L290.000,66.800 L281.000,66.800 Z" fill="url(#h-pine)" stroke="none"/>
+<path d="M281.000,110.000 L389.000,110.000 M389.000,110.000 L389.000,66.800 M389.000,66.800 L380.000,66.800 M380.000,66.800 L380.000,56.000 M380.000,56.000 L367.400,56.000 M367.400,56.000 L367.400,95.600 M367.400,95.600 L302.600,95.600 M302.600,95.600 L302.600,56.000 M302.600,56.000 L290.000,56.000 M290.000,56.000 L290.000,66.800 M290.000,66.800 L281.000,66.800 M281.000,66.800 L281.000,110.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="335.000" y1="115.400" x2="335.000" y2="48.800" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="388.000" y1="110.000" x2="403.100" y2="110.000" stroke="#111" stroke-width="0.15"/>
+<line x1="379.000" y1="56.000" x2="403.100" y2="56.000" stroke="#111" stroke-width="0.15"/>
+<line x1="401.600" y1="110.000" x2="401.600" y2="56.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="400.40" y="83.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 400.40 83.00)">30.0 overall</text>
+<line x1="281.000" y1="109.000" x2="281.000" y2="118.700" stroke="#111" stroke-width="0.15"/>
+<line x1="389.000" y1="109.000" x2="389.000" y2="118.700" stroke="#111" stroke-width="0.15"/>
+<line x1="281.000" y1="117.200" x2="389.000" y2="117.200" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="335.00" y="116.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">60.0</text>
+<line x1="302.600" y1="57.000" x2="302.600" y2="45.500" stroke="#111" stroke-width="0.15"/>
+<line x1="367.400" y1="57.000" x2="367.400" y2="45.500" stroke="#111" stroke-width="0.15"/>
+<line x1="302.600" y1="47.000" x2="367.400" y2="47.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="335.00" y="45.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D36.0 socket</text>
+<line x1="368.400" y1="95.600" x2="356.900" y2="95.600" stroke="#111" stroke-width="0.15"/>
+<line x1="368.400" y1="56.000" x2="356.900" y2="56.000" stroke="#111" stroke-width="0.15"/>
+<line x1="358.400" y1="95.600" x2="358.400" y2="56.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="357.20" y="75.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 357.20 75.80)">22.0 deep</text>
+<line x1="282.000" y1="110.000" x2="268.700" y2="110.000" stroke="#111" stroke-width="0.15"/>
+<line x1="282.000" y1="95.600" x2="268.700" y2="95.600" stroke="#111" stroke-width="0.15"/>
+<line x1="270.200" y1="110.000" x2="270.200" y2="95.600" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="269.00" y="102.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 269.00 102.80)">8.0</text>
+<line x1="290.000" y1="57.000" x2="290.000" y2="38.300" stroke="#111" stroke-width="0.15"/>
+<line x1="380.000" y1="57.000" x2="380.000" y2="38.300" stroke="#111" stroke-width="0.15"/>
+<line x1="290.000" y1="39.800" x2="380.000" y2="39.800" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="335.00" y="38.60" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">50.0 tongue</text>
+<line x1="291.000" y1="66.800" x2="272.300" y2="66.800" stroke="#111" stroke-width="0.15"/>
+<line x1="291.000" y1="56.000" x2="272.300" y2="56.000" stroke="#111" stroke-width="0.15"/>
+<line x1="273.800" y1="66.800" x2="273.800" y2="56.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="272.60" y="61.40" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 272.60 61.40)">6.0</text>
+<text x="335.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 8 - BASE (SECTION)</text>
+<path d="M180.000,135.000 L270.000,135.000 L270.000,45.000 L180.000,45.000 Z" fill="#fff" stroke="none"/>
+<path d="M180.000,135.000 L270.000,135.000 M270.000,135.000 L270.000,45.000 M270.000,45.000 L180.000,45.000 M180.000,45.000 L180.000,135.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187.050,127.950 L262.950,127.950 L262.950,52.050 L187.050,52.050 Z" fill="none" stroke="none"/>
+<path d="M187.050,127.950 L262.950,127.950 M262.950,127.950 L262.950,52.050 M262.950,52.050 L187.050,52.050 M187.050,52.050 L187.050,127.950" fill="none" stroke="#111" stroke-width="0.25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 1"/>
+<text x="225.00" y="140.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">LID - PLAN (cavity dashed)</text>
+<path d="M180.000,250.000 L270.000,250.000 L270.000,160.000 L180.000,160.000 Z" fill="#fff" stroke="none"/>
+<path d="M180.000,250.000 L270.000,250.000 M270.000,250.000 L270.000,160.000 M270.000,160.000 L180.000,160.000 M180.000,160.000 L180.000,250.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M187.500,242.500 L262.500,242.500 L262.500,167.500 L187.500,167.500 Z" fill="none" stroke="none"/>
+<path d="M187.500,242.500 L262.500,242.500 M262.500,242.500 L262.500,167.500 M262.500,167.500 L187.500,167.500 M187.500,167.500 L187.500,242.500" fill="none" stroke="#111" stroke-width="0.25" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="225.000" cy="205.000" r="27.000" fill="none" stroke="#111" stroke-width="0.35"/>
+<circle cx="225.000" cy="205.000" r="26.250" fill="none" stroke="#111" stroke-width="0.2" stroke-dasharray="2 1"/>
+<line x1="174.000" y1="205.000" x2="276.000" y2="205.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="225.000" y1="256.000" x2="225.000" y2="154.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="198.000" y1="204.000" x2="198.000" y2="256.000" stroke="#111" stroke-width="0.15"/>
+<line x1="252.000" y1="204.000" x2="252.000" y2="256.000" stroke="#111" stroke-width="0.15"/>
+<line x1="198.000" y1="254.500" x2="252.000" y2="254.500" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="225.00" y="253.30" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D36.0</text>
+<text x="225.00" y="160.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">BASE - PLAN (bottle D35.0 dashed)</text>
+<text x="275.00" y="150.00" font-size="3.1999999999999997" text-anchor="start" font-weight="bold" fill="#111">NOTES</text>
+<text x="275.00" y="154.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">1. Material: pine, natural oil finish.</text>
+<text x="275.00" y="159.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    Base 45.1 g, lid 62.4 g.</text>
+<text x="275.00" y="163.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">2. Lid slides over the tongue and seats on the</text>
+<text x="275.00" y="168.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    base shoulder; 0.3 mm clearance per side</text>
+<text x="275.00" y="172.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    (50.0 tongue in 50.6 cavity).</text>
+<text x="275.00" y="177.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">3. Bottle D35.0 sits in the D36.0 socket,</text>
+<text x="275.00" y="181.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    0.5 mm per side; cap top is 4.0 mm below</text>
+<text x="275.00" y="186.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    the lid ceiling.</text>
+<text x="275.00" y="190.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">4. Socket floor is 8.0 mm above the base</text>
+<text x="275.00" y="195.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    underside.</text>
+<text x="275.00" y="199.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">5. Tolerances: +-0.2 mm unless stated.</text>
+<g stroke="#111" stroke-width="0.4" fill="none"><rect x="230" y="247" width="180" height="40"/><line x1="230" y1="265" x2="410" y2="265"/><line x1="230" y1="276" x2="410" y2="276"/><line x1="290" y1="265" x2="290" y2="287"/><line x1="335" y1="265" x2="335" y2="287"/><line x1="370" y1="265" x2="370" y2="287"/></g>
+<text x="233" y="254" font-size="5.2" font-weight="bold" fill="#111">BAMBOO ROLL-ON COLOGNE BOTTLE</text>
+<text x="233" y="262" font-size="3.6" font-weight="normal" fill="#111">ITEMS 8, 9 - DISPLAY CASE: BASE AND LID</text>
+<text x="233" y="270" font-size="2.2" font-weight="normal" fill="#111">Drawing no.</text>
+<text x="233" y="274.5" font-size="3.4" font-weight="bold" fill="#111">BRC-001-S5</text>
+<text x="293" y="270" font-size="2.2" font-weight="normal" fill="#111">Scale</text>
+<text x="293" y="274.5" font-size="3.4" font-weight="normal" fill="#111">2:1 / 1.8:1 / 1.5:1</text>
+<text x="338" y="270" font-size="2.2" font-weight="normal" fill="#111">Sheet</text>
+<text x="338" y="274.5" font-size="3.4" font-weight="normal" fill="#111">5 of 5</text>
+<text x="373" y="270" font-size="2.2" font-weight="normal" fill="#111">Revision</text>
+<text x="373" y="274.5" font-size="3.4" font-weight="normal" fill="#111">A</text>
+<text x="233" y="281" font-size="2.6" font-weight="normal" fill="#111">Units: mm | Third-angle projection</text>
+<text x="293" y="281" font-size="2.6" font-weight="normal" fill="#111">Drawn: O. Oluleye</text>
+<text x="338" y="281" font-size="2.6" font-weight="normal" fill="#111">Date: 28 Nov 2026</text>
+<text x="373" y="281" font-size="2.6" font-weight="normal" fill="#111">Tol: see notes</text>
+<text x="233" y="285.5" font-size="2.2" font-weight="normal" fill="#111">Oluwatimileyin Oluleye - CAD Designer</text>
+</svg>

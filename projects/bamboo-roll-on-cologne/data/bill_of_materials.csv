@@ -1,0 +1,10 @@
+item,qty,part,material,volume_mm3,mass_g,stl_file,drawing_sheet
+1,1,Glass bottle,Soda-lime glass,24332.8,53.05,BRC-001-001_glass-bottle.stl,2
+2,1,Roll-on insert,Polypropylene,1702.3,1.62,BRC-001-002_roll-on-insert.stl,3
+3,1,Roller ball D12.0,Stainless steel AISI 304,904.8,7.24,BRC-001-003_roller-ball.stl,3
+4,1,Bamboo cap,Moso bamboo,7580.3,5.31,BRC-001-004_bamboo-cap.stl,4
+5,1,O-ring 21.0 x 2.0,Silicone 70 Shore A,236.9,0.30,BRC-001-005_o-ring.stl,3
+6,3,Bamboo stalks,Bamboo,2610.4,1.82,BRC-001-006_bamboo-stalks.stl,4
+7,1,Stalk anchor,Soda-lime glass,1283.5,2.80,BRC-001-007_stalk-anchor.stl,4
+8,1,Case base,Pine,79006.7,45.05,BRC-001-008_case-base.stl,5
+9,1,Case lid,Pine,109364.4,62.37,BRC-001-009_case-lid.stl,5

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 6" refX="10" refY="3" markerWidth="3.2" markerHeight="2.0" orient="auto-start-reverse"><path d="M0,0 L10,3 L0,6 z" fill="#111"/></marker><pattern id="h-glass" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#1f8a6a" stroke-width="0.45"/></pattern><pattern id="h-insert" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#7a4bb3" stroke-width="0.45"/></pattern><pattern id="h-ball" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#444444" stroke-width="0.45"/></pattern><pattern id="h-cap" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#c4661b" stroke-width="0.45"/></pattern><pattern id="h-oring" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(90)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#222222" stroke-width="0.45"/></pattern><pattern id="h-anchor" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#2c6db5" stroke-width="0.45"/></pattern><pattern id="h-pine" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="2" fill="#fff"/><line x1="0" y1="0" x2="0" y2="2" stroke="#b07d2b" stroke-width="0.45"/></pattern></defs>
+<rect width="420" height="297" fill="#fff"/><rect x="10" y="10" width="400" height="277" fill="none" stroke="#111" stroke-width="0.7"/>
+<path d="M131.000,232.000 L155.000,232.000 L158.000,229.000 L158.000,184.000 L173.000,184.000 L173.000,175.000 L155.000,175.000 L155.000,148.000 L140.600,148.000 L140.600,150.400 L146.600,150.400 L146.600,200.800 L131.000,200.800 Z" fill="url(#h-insert)" stroke="none"/>
+<path d="M131.000,232.000 L155.000,232.000 M155.000,232.000 L158.000,229.000 M158.000,229.000 L158.000,184.000 M158.000,184.000 L173.000,184.000 M173.000,184.000 L173.000,175.000 M173.000,175.000 L155.000,175.000 M155.000,175.000 L155.000,148.000 M155.000,148.000 L140.600,148.000 M140.600,148.000 L140.600,150.400 M140.600,150.400 L146.600,150.400 M146.600,150.400 L146.600,200.800 M146.600,200.800 L131.000,200.800 M131.000,200.800 L131.000,232.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89.000,232.000 L65.000,232.000 L62.000,229.000 L62.000,184.000 L47.000,184.000 L47.000,175.000 L65.000,175.000 L65.000,148.000 L79.400,148.000 L79.400,150.400 L73.400,150.400 L73.400,200.800 L89.000,200.800 Z" fill="url(#h-insert)" stroke="none"/>
+<path d="M89.000,232.000 L65.000,232.000 M65.000,232.000 L62.000,229.000 M62.000,229.000 L62.000,184.000 M62.000,184.000 L47.000,184.000 M47.000,184.000 L47.000,175.000 M47.000,175.000 L65.000,175.000 M65.000,175.000 L65.000,148.000 M65.000,148.000 L79.400,148.000 M79.400,148.000 L79.400,150.400 M79.400,150.400 L73.400,150.400 M73.400,150.400 L73.400,200.800 M73.400,200.800 L89.000,200.800 M89.000,200.800 L89.000,232.000" fill="none" stroke="#111" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="238" x2="110" y2="140" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="174.000" y1="232.000" x2="24.500" y2="232.000" stroke="#111" stroke-width="0.15"/>
+<line x1="174.000" y1="148.000" x2="24.500" y2="148.000" stroke="#111" stroke-width="0.15"/>
+<line x1="26.000" y1="232.000" x2="26.000" y2="148.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="24.80" y="190.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 24.80 190.00)">14.0</text>
+<line x1="47.000" y1="176.000" x2="47.000" y2="125.500" stroke="#111" stroke-width="0.15"/>
+<line x1="173.000" y1="176.000" x2="173.000" y2="125.500" stroke="#111" stroke-width="0.15"/>
+<line x1="47.000" y1="127.000" x2="173.000" y2="127.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="110.00" y="125.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D21.0 flange</text>
+<line x1="65.000" y1="149.000" x2="65.000" y2="113.500" stroke="#111" stroke-width="0.15"/>
+<line x1="155.000" y1="149.000" x2="155.000" y2="113.500" stroke="#111" stroke-width="0.15"/>
+<line x1="65.000" y1="115.000" x2="155.000" y2="115.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="110.00" y="113.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D15.0 housing</text>
+<line x1="62.000" y1="231.000" x2="62.000" y2="254.500" stroke="#111" stroke-width="0.15"/>
+<line x1="158.000" y1="231.000" x2="158.000" y2="254.500" stroke="#111" stroke-width="0.15"/>
+<line x1="62.000" y1="253.000" x2="158.000" y2="253.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="110.00" y="251.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D16.0 plug (press fit)</text>
+<line x1="89.000" y1="231.000" x2="89.000" y2="242.500" stroke="#111" stroke-width="0.15"/>
+<line x1="131.000" y1="231.000" x2="131.000" y2="242.500" stroke="#111" stroke-width="0.15"/>
+<line x1="89.000" y1="241.000" x2="131.000" y2="241.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="133.50" y="242.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">D7.0</text>
+<line x1="172.000" y1="184.000" x2="201.500" y2="184.000" stroke="#111" stroke-width="0.15"/>
+<line x1="172.000" y1="175.000" x2="201.500" y2="175.000" stroke="#111" stroke-width="0.15"/>
+<line x1="200.000" y1="184.000" x2="200.000" y2="175.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="198.80" y="179.50" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 198.80 179.50)">1.5</text>
+<line x1="63.000" y1="232.000" x2="36.500" y2="232.000" stroke="#111" stroke-width="0.15"/>
+<line x1="63.000" y1="184.000" x2="36.500" y2="184.000" stroke="#111" stroke-width="0.15"/>
+<line x1="38.000" y1="232.000" x2="38.000" y2="184.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="36.80" y="208.00" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 36.80 208.00)">8.0 plug</text>
+<line x1="157.000" y1="232.000" x2="186.500" y2="232.000" stroke="#111" stroke-width="0.15"/>
+<line x1="157.000" y1="200.800" x2="186.500" y2="200.800" stroke="#111" stroke-width="0.15"/>
+<line x1="185.000" y1="232.000" x2="185.000" y2="200.800" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="183.80" y="216.40" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111" transform="rotate(-90 183.80 216.40)">5.2</text>
+<line x1="143.600" y1="149.200" x2="215.000" y2="40.000" stroke="#111" stroke-width="0.2"/>
+<circle cx="143.60" cy="149.20" r="0.5" fill="#111"/>
+<text x="216.20" y="41.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">Retention lip D10.2, 0.4 thick</text>
+<line x1="146.600" y1="178.000" x2="215.000" y2="50.000" stroke="#111" stroke-width="0.2"/>
+<circle cx="146.60" cy="178.00" r="0.5" fill="#111"/>
+<text x="216.20" y="51.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">Ball socket D12.2</text>
+<line x1="140.000" y1="200.800" x2="215.000" y2="60.000" stroke="#111" stroke-width="0.2"/>
+<circle cx="140.00" cy="200.80" r="0.5" fill="#111"/>
+<text x="216.20" y="61.00" font-size="3.0" text-anchor="start" font-weight="normal" fill="#111">Ball seat floor, 5.2 above base</text>
+<text x="110.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 2 - ROLL-ON INSERT (SECTION)</text>
+<circle cx="300.000" cy="100.000" r="36.000" fill="url(#h-ball)" stroke="#111" stroke-width="0.35"/>
+<line x1="252.000" y1="100.000" x2="348.000" y2="100.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="300.000" y1="148.000" x2="300.000" y2="52.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="264.000" y1="99.000" x2="264.000" y2="149.500" stroke="#111" stroke-width="0.15"/>
+<line x1="336.000" y1="99.000" x2="336.000" y2="149.500" stroke="#111" stroke-width="0.15"/>
+<line x1="264.000" y1="148.000" x2="336.000" y2="148.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="300.00" y="146.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D12.0 +-0.01</text>
+<text x="300.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 3 - ROLLER BALL</text>
+<text x="300.00" y="29.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">Stainless steel AISI 304, polished</text>
+<circle cx="380.000" cy="100.000" r="10.000" fill="url(#h-oring)" stroke="#111" stroke-width="0.35"/>
+<line x1="370.000" y1="99.000" x2="370.000" y2="129.500" stroke="#111" stroke-width="0.15"/>
+<line x1="390.000" y1="99.000" x2="390.000" y2="129.500" stroke="#111" stroke-width="0.15"/>
+<line x1="370.000" y1="128.000" x2="390.000" y2="128.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="380.00" y="126.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">CS 2.0</text>
+<text x="380.00" y="24.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">ITEM 5</text>
+<text x="380.00" y="29.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">O-ring 21.0 x 2.0</text>
+<text x="380.00" y="33.00" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">Silicone 70 Shore A</text>
+<circle cx="325.000" cy="190.000" r="42.000" fill="#fff" stroke="#111" stroke-width="0.35"/>
+<circle cx="325.000" cy="190.000" r="30.000" fill="none" stroke="#111" stroke-width="0.35"/>
+<circle cx="325.000" cy="190.000" r="24.400" fill="none" stroke="#111" stroke-width="0.25" stroke-dasharray="2 1"/>
+<circle cx="325.000" cy="190.000" r="20.400" fill="none" stroke="#111" stroke-width="0.35"/>
+<circle cx="325.000" cy="190.000" r="14.000" fill="none" stroke="#111" stroke-width="0.25" stroke-dasharray="2 1"/>
+<line x1="277.000" y1="190.000" x2="373.000" y2="190.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="325.000" y1="238.000" x2="325.000" y2="142.000" stroke="#b00020" stroke-width="0.2" stroke-dasharray="8 1.5 1.5 1.5"/>
+<line x1="283.000" y1="191.000" x2="283.000" y2="136.500" stroke="#111" stroke-width="0.15"/>
+<line x1="367.000" y1="191.000" x2="367.000" y2="136.500" stroke="#111" stroke-width="0.15"/>
+<line x1="283.000" y1="138.000" x2="367.000" y2="138.000" stroke="#111" stroke-width="0.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<text x="325.00" y="136.80" font-size="3.0" text-anchor="middle" font-weight="normal" fill="#111">D21.0</text>
+<text x="325.00" y="140.00" font-size="3.8" text-anchor="middle" font-weight="bold" fill="#111">PLAN VIEW</text>
+<text x="235.00" y="218.00" font-size="3.1999999999999997" text-anchor="start" font-weight="bold" fill="#111">NOTES</text>
+<text x="235.00" y="222.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">1. Insert: polypropylene, white. Mass 1.6 g.</text>
+<text x="235.00" y="227.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">2. Ball seat floor and retention lip locate the ball with</text>
+<text x="235.00" y="231.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">    0.27 mm axial play and 0.1 mm radial clearance.</text>
+<text x="235.00" y="236.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">3. Lip is crimped over the ball at assembly.</text>
+<text x="235.00" y="240.50" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">4. O-ring installed ID 22.0 mm (4.8% stretch).</text>
+<text x="235.00" y="245.00" font-size="2.8" text-anchor="start" font-weight="normal" fill="#111">5. Tolerances: +-0.1 mm unless stated.</text>
+<g stroke="#111" stroke-width="0.4" fill="none"><rect x="230" y="247" width="180" height="40"/><line x1="230" y1="265" x2="410" y2="265"/><line x1="230" y1="276" x2="410" y2="276"/><line x1="290" y1="265" x2="290" y2="287"/><line x1="335" y1="265" x2="335" y2="287"/><line x1="370" y1="265" x2="370" y2="287"/></g>
+<text x="233" y="254" font-size="5.2" font-weight="bold" fill="#111">BAMBOO ROLL-ON COLOGNE BOTTLE</text>
+<text x="233" y="262" font-size="3.6" font-weight="normal" fill="#111">ITEMS 2, 3, 5 - ROLL-ON INSERT, ROLLER BALL, O-RING</text>
+<text x="233" y="270" font-size="2.2" font-weight="normal" fill="#111">Drawing no.</text>
+<text x="233" y="274.5" font-size="3.4" font-weight="bold" fill="#111">BRC-001-S3</text>
+<text x="293" y="270" font-size="2.2" font-weight="normal" fill="#111">Scale</text>
+<text x="293" y="274.5" font-size="3.4" font-weight="normal" fill="#111">6:1 / 10:1</text>
+<text x="338" y="270" font-size="2.2" font-weight="normal" fill="#111">Sheet</text>
+<text x="338" y="274.5" font-size="3.4" font-weight="normal" fill="#111">3 of 5</text>
+<text x="373" y="270" font-size="2.2" font-weight="normal" fill="#111">Revision</text>
+<text x="373" y="274.5" font-size="3.4" font-weight="normal" fill="#111">A</text>
+<text x="233" y="281" font-size="2.6" font-weight="normal" fill="#111">Units: mm | Third-angle projection</text>
+<text x="293" y="281" font-size="2.6" font-weight="normal" fill="#111">Drawn: O. Oluleye</text>
+<text x="338" y="281" font-size="2.6" font-weight="normal" fill="#111">Date: 28 Nov 2026</text>
+<text x="373" y="281" font-size="2.6" font-weight="normal" fill="#111">Tol: see notes</text>
+<text x="233" y="285.5" font-size="2.2" font-weight="normal" fill="#111">Oluwatimileyin Oluleye - CAD Designer</text>
+</svg>
