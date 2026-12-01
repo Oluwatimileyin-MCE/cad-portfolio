@@ -1,0 +1,6 @@
+mark_ml,height_above_inner_floor_mm,height_above_base_mm,z_from_sleeve_underside_mm,cad_volume_ml
+60,22.296,27.296,30.296,60.000
+120,44.242,49.242,52.242,120.000
+180,66.190,71.190,74.190,180.005
+240,88.134,93.134,96.134,240.000
+brim-full,120.500,125.500,128.500,303.033

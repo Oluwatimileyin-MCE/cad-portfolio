@@ -1,0 +1,8 @@
+item,part_no,part,qty,material,volume_cm3,density_g_cm3,mass_g
+1,BTL-001,Glass bottle,1,Borosilicate glass 3.3,71.115,2.23,158.6
+2,BTL-002,Silicone sleeve,1,LSR Shore A 50 translucent teal,70.013,1.15,80.5
+3,BTL-003,Steel collar,1,AISI 304 0.8 mm,3.084,7.93,24.5
+4,BTL-004,Silicone nipple,1,Platinum-cured LSR Shore A 40,7.039,1.12,7.9
+5,BTL-005,Travel cap,1,Polypropylene,34.581,0.905,31.3
+,,Total without cap,4,,151.251,,271.5
+,,Total with cap,5,,185.832,,302.8

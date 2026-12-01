@@ -1,0 +1,32 @@
+part,parameter,value_mm,tolerance
+BTL-001,Body outside diameter,64.0,+/-0.6
+BTL-001,Neck outside diameter,52.0,+/-0.3
+BTL-001,Neck bore,47.0,+/-0.3
+BTL-001,Body wall,2.5,min 2.0
+BTL-001,Floor thickness,5.0,+/-0.7
+BTL-001,Overall height base to rim,125.5,+/-0.8
+BTL-001,Lug width (degrees),18,+/-1.5
+BTL-001,Lug height,3.0,+/-0.3
+BTL-001,Lug radial height,1.5,+/-0.2
+BTL-002,Outside diameter,70.0,+/-0.5
+BTL-002,Height,112.0,+/-0.5
+BTL-002,Neck ring diameter,56.0,+/-0.4
+BTL-002,Wall on body,3.0,+/-0.3
+BTL-002,Window width,14.0,+/-0.4
+BTL-002,Window length,84.0,+/-0.4
+BTL-002,Temperature pad diameter,14.0,
+BTL-003,Sheet thickness,0.8,+/-0.05
+BTL-003,Outside diameter,57.4,+/-0.15
+BTL-003,Aperture diameter,41.0,+/-0.15
+BTL-003,Height,18.4,+/-0.15
+BTL-003,Slot height,3.4,+0.1/0
+BTL-004,Overall height,41.5,+/-0.3
+BTL-004,Flange diameter,54.0,+/-0.3
+BTL-004,Flange thickness free,3.0,+/-0.2
+BTL-004,Neck diameter,40.0,+/-0.3
+BTL-004,Retention ring diameter,42.0,+/-0.3
+BTL-004,Feed hole diameter,0.9,+/-0.05
+BTL-005,Height,64.0,+/-0.3
+BTL-005,Outside diameter,65.0,+/-0.3
+BTL-005,Inside diameter,60.0,+/-0.2
+BTL-005,Snap bead diameter,55.6,+/-0.1

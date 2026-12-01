@@ -1,0 +1,10 @@
+check,result,method
+Interior volume to rim,303.03 mL,CAD solid of the bottle cavity
+Graduation 60 mL,60.000 mL at z = 30.296,CAD volume of the cavity up to the mark
+Graduation 120 mL,120.000 mL at z = 52.242,CAD volume of the cavity up to the mark
+Graduation 180 mL,180.005 mL at z = 74.190,CAD volume of the cavity up to the mark
+Graduation 240 mL,240.000 mL at z = 96.134,CAD volume of the cavity up to the mark
+Assembly interference,1 overlap: nipple flange vs collar plate 556.18 mm3,Fusion interference analysis of all five parts
+Interference meaning,Intentional 20 percent flange seal compression (3.0 to 2.4 mm),Design intent
+Overall envelope,70 x 70 x 170 mm (176 mm with cap),CAD bounding boxes
+Empty mass,271.5 g without cap and 302.8 g with cap,CAD volume x nominal density
