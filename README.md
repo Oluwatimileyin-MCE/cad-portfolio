@@ -4,7 +4,7 @@
 
 **Oluwatimileyin Oluleye** · Enclosure & Product Design Engineer · Remote, working with clients internationally
 
-[Request a quote](mailto:oluwatimileyinoluleye@gmail.com?subject=Quote%20request) · [LinkedIn](https://www.linkedin.com/in/oluwatimileyinoluleye)
+[Request a quote](https://mail.google.com/mail/?view=cm&fs=1&to=oluwatimileyinoluleye@gmail.com&su=Quote%20request&body=Project%20type:%0ADimensions%20or%20sketch:%0AWhat%20it%20must%20survive:%0ADeadline:) or email oluwatimileyinoluleye@gmail.com · [LinkedIn](https://www.linkedin.com/in/oluwatimileyinoluleye)
 
 <table>
 <tr>
