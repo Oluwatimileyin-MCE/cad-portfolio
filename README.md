@@ -1,106 +1,82 @@
-﻿# CAD Design Portfolio
+# Enclosure & Product Design Portfolio
 
-All my CAD designs in one place. Each project has its own folder with the model exports, drawings, parameter data and a write-up of the design process and how the design was checked.
+**I turn PCBs and prototypes into manufacturable housings.** Electronics enclosures, outdoor sheet-metal cabinets, food packaging and CNC-ready machined parts, delivered with STEP files, dimensioned drawings and a clear specification.
 
-**Oluwatimileyin Oluleye** Â· CAD Designer Â· [oluwatimileyinoluleye@gmail.com](mailto:oluwatimileyinoluleye@gmail.com) Â· [LinkedIn](https://www.linkedin.com/in/oluwatimileyinoluleye)
+**Oluwatimileyin Oluleye** · Enclosure & Product Design Engineer · Remote, working with clients internationally
 
----
+[Request a quote](mailto:oluwatimileyinoluleye@gmail.com?subject=Quote%20request) · [LinkedIn](https://www.linkedin.com/in/oluwatimileyinoluleye)
 
-## Contractors: start here
+<table>
+<tr>
+<td width='50%'><a href='projects/orange-pi-zero-3-enclosure/'><img src='projects/orange-pi-zero-3-enclosure/docs/images/01-assembly-iso.png' alt='Orange Pi Zero 3 enclosure' width='100%'></a></td>
+<td width='50%'><a href='projects/outdoor-telecom-cabinet-system/'><img src='projects/outdoor-telecom-cabinet-system/docs/images/01-closed-front-right.png' alt='Outdoor telecom cabinet system' width='100%'></a></td>
+</tr>
+</table>
 
-1. Open the project folder from the table below.
-2. Read its **`START-HERE.md`**. It is one page and tells you which file to open, how to check the import, and what is and is not finished.
-3. Every project follows the same layout, so you always know where to look.
+## What I design
+
+| Service | You receive |
+|---|---|
+| 3D-printable electronics enclosures | STEP, STL, dimensioned drawings, assembly guide |
+| Outdoor sheet-metal cabinets | 3D model, drawing set with BOM and tolerances, specification |
+| Packaging and containers | Parametric 3D model, drawings, snap-fit validation |
+| CNC-machined mechanical parts | STEP, GD&T drawing, manufacturing plan, CAM toolpaths |
+
+Send me your board dimensions or a sketch and what it needs to survive, and I will tell you how I would approach it.
 
 ## Projects
 
-| Project | What it is | Tools | Status |
+All models are built in Autodesk Fusion. Each project folder has its own `START-HERE.md`.
+
+### Electronics enclosures
+
+| Project | What it is | What you get | Status |
 |---|---|---|---|
-<<<<<<< HEAD
-<<<<<<< Updated upstream
-| [Petrol Engine Connecting Rod: CAD, GD&T Drawing and CNC CAM](projects/connecting-rod-cnc/) ([start here](projects/connecting-rod-cnc/START-HERE.md)) | Split-cap connecting rod with I-section shank, 42 H7 and 22 H7 bores. 3D model, A3 drawing with size and geometric tolerances, specification, manufacturing and inspection plan, four-setup CNC program (Fusion Manufacture) with simulation video, posted G-code, STEP/STL/F3D files and multi-angle views. | Autodesk Fusion (Design and Manufacture) | Design complete; CAM toolpaths generated and simulated, NC programs posted |
-=======
-| [Bamboo Roll-On Cologne Bottle](projects/bamboo-roll-on-cologne/) ([start here](projects/bamboo-roll-on-cologne/START-HERE.md)) | Glass roll-on cologne bottle with a bamboo cap, bamboo stalks inside the glass and a single-bottle pine case. 3D assembly, 5-sheet dimensioned drawing set with bill of materials, specification, STEP/STL/F3D exports and multi-angle and section views. | Autodesk Fusion | Design complete; interference-checked, Rev A released |
->>>>>>> Stashed changes
-| [Cable Connector Strain Relief Boot and Injection Mold](projects/cable-strain-relief-mold/) | Overmolded M12-style cable strain relief boot in Nylon 6/6 or silicone, with its two-half aluminium injection mold. 3D model, 2-sheet technical drawing, mold toolpaths (Fusion Manufacture), STEP/STL/F3D files and multi-angle views. | Autodesk Fusion | Design complete; mold CAM toolpaths generated |
-| [One-Litre Threaded Water Flask](projects/one-litre-water-flask/) ([start here](projects/one-litre-water-flask/START-HERE.md)) | One-litre portable water flask with a 3-start screw cap, silicone face gasket and a captive strap on two interlinked link rings. 3D model, 5-sheet dimensioned drawing set, specification, assembly guide, STL files and multi-angle views. | Autodesk Fusion | Design complete; fit, clearance and motion checked in CAD |
-| [Outdoor Telecom Cabinet System](projects/outdoor-telecom-cabinet-system/) ([start here](projects/outdoor-telecom-cabinet-system/START-HERE.md)) | RAN equipment cabinet with external battery cabinet: direct-air cooling hoods, 23RU rack, 12 kW DC power system and three battery strings. 3D assembly with door joints and section view, dimensioned general-arrangement drawing, specification, STEP/STL exports and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [23RU Outdoor Telecom Cabinet](projects/outdoor-telecom-cabinet-23ru/) ([start here](projects/outdoor-telecom-cabinet-23ru/START-HERE.md)) | Pole-mount outdoor telecom cabinet with a 23RU, 19-inch open rack, hinged louvred door, rear filter housing, sloped mudroom and monopole side port. 3D model, 4-sheet dimensioned drawing set with bill of materials, tolerances and fabrication data, specification and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [Outdoor Telecom Cabinet 900 x 900 x 2060](projects/outdoor-telecom-cabinet-900/) ([start here](projects/outdoor-telecom-cabinet-900/START-HERE.md)) | Outdoor telecom cabinet on a hoistable plinth with a hinged lockable door, 30U 19-inch rack, battery compartment, 1500 W side air conditioner and monitoring sensors. Jointed 3D assembly with opening door, dimensioned drawing, specification, STEP and STL exports and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [22U Pyramid-Canopy Outdoor Street Cabinet](projects/street-cabinet-22u/) ([start here](projects/street-cabinet-22u/START-HERE.md)) | 22U outdoor street cabinet for fibre distribution with pyramid canopy, front and side doors, base cable entries and rack frame. 3D model, 2-sheet dimensioned drawing set, specification and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [Orange Pi Zero 3 Enclosure](projects/orange-pi-zero-3-enclosure/) ([start here](projects/orange-pi-zero-3-enclosure/START-HERE.md)) | Gasketed, print-ready enclosure for an Orange Pi Zero 3 with LCD window, card reader, switch, reset pin and angled vents. 3D assembly, 4-sheet drawing set, specification, assembly guide and STL print files. | Autodesk Fusion | Design complete; interference-checked, print files released |
-=======
-| [Premium 240 mL Glass Baby Feeding Bottle](projects/baby-feeding-bottle-240ml/) ([start here](projects/baby-feeding-bottle-240ml/START-HERE.md)) | Wide-neck borosilicate bottle with silicone grip sleeve, four-lug steel collar, anti-colic nipple and travel cap. Full 3D assembly, STEP and STL models, specification and CAD-verified capacity marks. | Autodesk Fusion | Design complete; capacity and assembly interference verified in CAD |
->>>>>>> 93ab82f (Add premium 240 mL glass baby feeding bottle: assembly, STEP/STL, specification, data and renders)
-| [750 mL Takeaway Container](projects/takeaway-container-750/) ([start here](projects/takeaway-container-750/START-HERE.md)) | Stackable clear takeaway pack with snap-fit lid and integral plug seal. Drawing audit, parametric build and digital fit verification. | Autodesk Fusion | Digitally verified; physical prototype testing pending |
-| [Four-Side Clip-Lock Food Container](projects/clip-lock-container/) ([start here](projects/clip-lock-container/START-HERE.md)) | Gasketed food container with four PP latch clips. Full 3D assembly, 6-sheet drawing set, specification and snap-fit validation. | Autodesk Fusion | Design complete; interference and snap-fit validated |
-| [Modern Minimalist Stainless Steel Dining Set](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/modern-minimalist-ss-dining-set) ([start here](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/modern-minimalist-ss-dining-set/START-HERE.md)) | Four-seat dining set: marble-print glass-top table on a mirror-polished 304 stainless frame with four upholstered chairs on tapered stainless legs. 3D assembly, three dimensioned drawing sheets, specification, bill of materials, STEP/STL/F3D exports and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [Modern Minimalist Stainless Steel Dining Set](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/stainless-steel-dining-set) ([start here](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/stainless-steel-dining-set/START-HERE.md)) | Stainless steel dining table with sintered stone top and four wire-frame chairs. 3D assembly, 3-sheet dimensioned drawing set with bill of materials, specification, F3D/STEP/STL exports and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
-| [E Signature Perfume Bottle](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/e-perfume-bottle) ([start here](https://github.com/Oluwatimileyin-MCE/cad-portfolio/blob/main/projects/e-perfume-bottle/START-HERE.md)) | Luxury glass perfume bottle with a bespoke polished-gold snap-fit cap and engraved "E" monogram. 3D assembly, 3-sheet drawing set with mould parting lines, specification, STEP/STL exports, renders in three glass finishes and multi-angle views. | Autodesk Fusion | Design complete; Rev A released |
+| [Orange Pi Zero 3 Enclosure](projects/orange-pi-zero-3-enclosure/) ([start here](projects/orange-pi-zero-3-enclosure/START-HERE.md)) | Gasketed, print-ready housing with LCD window, card reader, switch and angled vents. | STEP, STL print files, 4-sheet drawing set, specification, assembly guide | Design complete; interference-checked, print files released |
 
-<!-- Add a new row here for each project. Keep the newest at the top. -->
+### Outdoor cabinets
 
-<p align="center">
-  <a href="projects/takeaway-container-750/">
-    <img src="projects/takeaway-container-750/docs/images/03-lid-seated-on-base.png" alt="750 mL takeaway container with lid seated on base" width="520">
-  </a>
-</p>
+| Project | What it is | What you get | Status |
+|---|---|---|---|
+| [Outdoor Telecom Cabinet System](projects/outdoor-telecom-cabinet-system/) ([start here](projects/outdoor-telecom-cabinet-system/START-HERE.md)) | RAN cabinet plus battery cabinet: 23RU rack, 12 kW DC power, direct-air cooling hoods. | 3D assembly, general-arrangement drawing, specification, STEP/STL | Design complete; Rev A released |
+| [23RU Outdoor Telecom Cabinet](projects/outdoor-telecom-cabinet-23ru/) ([start here](projects/outdoor-telecom-cabinet-23ru/START-HERE.md)) | Pole-mount cabinet with 19-inch rack, louvred door and rear filter housing. | 3D model, 4-sheet drawing set with BOM and tolerances, specification | Design complete; Rev A released |
+| [Outdoor Telecom Cabinet 900 x 900 x 2060](projects/outdoor-telecom-cabinet-900/) ([start here](projects/outdoor-telecom-cabinet-900/START-HERE.md)) | Cabinet on a hoistable plinth with 30U rack, battery compartment and 1500 W air conditioner. | Jointed 3D assembly, drawing, specification, STEP/STL | Design complete; Rev A released |
+| [22U Pyramid-Canopy Street Cabinet](projects/street-cabinet-22u/) ([start here](projects/street-cabinet-22u/START-HERE.md)) | Fibre distribution cabinet with pyramid canopy, two doors and base cable entries. | 3D model, 2-sheet drawing set, specification | Design complete; Rev A released |
 
-## How this repository is organised
+### Packaging and containers
 
-```
-cad-portfolio/
-â”œâ”€â”€ README.md                  # this index
-â”œâ”€â”€ projects/
-â”‚   â””â”€â”€ <project-name>/        # one folder per design, lower-case-with-hyphens
-â”‚       â”œâ”€â”€ START-HERE.md      # one-page guide: which file to open, status, open items
-â”‚       â”œâ”€â”€ README.md          # case study: brief, process, verification, status
-â”‚       â”œâ”€â”€ CHANGELOG.md       # revision history
-â”‚       â”œâ”€â”€ cad/               # .f3d / .step model exports
-â”‚       â”œâ”€â”€ print/             # STL print files (where applicable)
-â”‚       â”œâ”€â”€ data/              # parameter tables, test results (CSV)
-â”‚       â””â”€â”€ docs/              # drawings, images, specs
-â”œâ”€â”€ templates/
-â”‚   â””â”€â”€ project-template/      # copy this to start a new project
-â”œâ”€â”€ .gitattributes             # Git LFS rules for large CAD/binary files
-â””â”€â”€ .gitignore
-```
+| Project | What it is | What you get | Status |
+|---|---|---|---|
+| [750 mL Takeaway Container](projects/takeaway-container-750/) ([start here](projects/takeaway-container-750/START-HERE.md)) | Stackable clear pack with snap-fit lid and integral plug seal. | Parametric model, drawing audit, digital fit verification | Digitally verified; physical prototype testing pending |
+| [Four-Side Clip-Lock Food Container](projects/clip-lock-container/) ([start here](projects/clip-lock-container/START-HERE.md)) | Gasketed container with four PP latch clips. | 3D assembly, 6-sheet drawing set, specification, snap-fit validation | Design complete; interference and snap-fit validated |
 
-## Adding a new project
+### Consumer products
 
-1. Copy `templates/project-template/` to `projects/<new-project-name>/`.
-2. Fill in its `START-HERE.md` first (the one-page contractor guide), then `README.md` and `CHANGELOG.md`.
-3. Export the model from Fusion into `cad/`: **File > Export** as `.f3d` (editable in Fusion) and `.step` (opens in any CAD tool).
-4. Put drawings and images in `docs/`, and parameter tables and test results in `data/`.
-5. Add a row to the table above.
-6. Commit and push (see below).
+| Project | What it is | What you get | Status |
+|---|---|---|---|
+| [Premium 240 mL Glass Baby Feeding Bottle](projects/baby-feeding-bottle-240ml/) ([start here](projects/baby-feeding-bottle-240ml/START-HERE.md)) | Borosilicate bottle with silicone grip sleeve, four-lug steel collar and anti-colic nipple. | 3D assembly, STEP/STL, specification, CAD-verified capacity marks | Design complete; capacity and assembly interference verified in CAD |
+| [Bamboo Roll-On Cologne Bottle](projects/bamboo-roll-on-cologne/) ([start here](projects/bamboo-roll-on-cologne/START-HERE.md)) | Glass roll-on bottle with a bamboo cap, bamboo stalks and a pine case. | 3D assembly, 5-sheet drawing set with BOM, specification, STEP/STL/F3D | Design complete; interference-checked, Rev A released |
+| [E Signature Perfume Bottle](projects/e-perfume-bottle/) ([start here](projects/e-perfume-bottle/START-HERE.md)) | Glass bottle with a polished-gold snap-fit cap and engraved monogram. | 3D assembly, 3-sheet drawing set with mould parting lines, STEP/STL, renders | Design complete; Rev A released |
+| [One-Litre Threaded Water Flask](projects/one-litre-water-flask/) ([start here](projects/one-litre-water-flask/START-HERE.md)) | Flask with a 3-start screw cap, silicone gasket and captive strap. | 3D model, 5-sheet drawing set, specification, assembly guide, STL | Design complete; fit, clearance and motion checked in CAD |
+| [Modern Minimalist Stainless Steel Dining Set](projects/modern-minimalist-ss-dining-set/) ([start here](projects/modern-minimalist-ss-dining-set/START-HERE.md)) | Four-seat set: glass-top table on a mirror-polished 304 frame with four upholstered chairs. | 3D assembly, 3 drawing sheets, specification, BOM, STEP/STL/F3D | Design complete; Rev A released |
+| [Stainless Steel Dining Set, Sintered Stone Top](projects/stainless-steel-dining-set/) ([start here](projects/stainless-steel-dining-set/START-HERE.md)) | Stainless table with a sintered stone top and four wire-frame chairs. | 3D assembly, 3-sheet drawing set with BOM, specification, F3D/STEP/STL | Design complete; Rev A released |
 
-## First-time setup
+### CNC-machined mechanical parts
 
-```bash
-# one-time, per machine
-git lfs install
+| Project | What it is | What you get | Status |
+|---|---|---|---|
+| [Steam Engine Crosshead Block](projects/steam-engine-crosshead-block/) ([start here](projects/steam-engine-crosshead-block/START-HERE.md)) | Forked crosshead block with a D32 H7 pin hole and tapered piston-rod seat, machined on a 3-axis VMC. | STEP/STL/F3D, A3 drawing with GD&T, manufacturing plan, 4-setup CAM program, machine simulation video | Design complete; CAM toolpaths generated, machine simulation recorded |
+| [Petrol Engine Connecting Rod](projects/connecting-rod-cnc/) ([start here](projects/connecting-rod-cnc/START-HERE.md)) | Split-cap connecting rod with I-section shank and 42 H7 and 22 H7 bores. | 3D model, A3 GD&T drawing, manufacturing and inspection plan, 4-setup CAM program, simulation video, posted G-code, STEP/STL/F3D | Design complete; CAM toolpaths generated and simulated, NC programs posted |
+| [Cable Strain Relief Boot and Injection Mold](projects/cable-strain-relief-mold/) | Overmolded M12-style boot in Nylon 6/6 or silicone, with its two-half aluminium mold. | 3D model, 2-sheet drawing, mold toolpaths, STEP/STL/F3D | Design complete; mold CAM toolpaths generated |
 
-# create the repo on GitHub first (empty, no README), then:
-cd cad-portfolio
-git init
-git add .
-git commit -m "Add CAD portfolio with takeaway container project"
-git branch -M main
-git remote add origin https://github.com/<your-username>/cad-portfolio.git
-git push -u origin main
-```
+## For manufacturers and fabricators
 
-For each later project:
+1. Open the project folder from the tables above.
+2. Read its **`START-HERE.md`**. It is one page and tells you which file to open, how to check the import, and what is and is not finished.
+3. Every project follows the same layout, so you always know where to look.
 
-```bash
-git add projects/<new-project-name> README.md
-git commit -m "Add <new-project-name>"
-git push
-```
+---
 
-## Notes
+Designs shown here are portfolio samples. Contact me to commission or license them.
 
-- **Git LFS:** CAD files (`.f3d`, `.step`, `.stl` and similar), PDFs and videos are tracked with Git LFS (see `.gitattributes`). Screenshots (`.png`, `.jpg`) are kept as normal files so they show in READMEs and can be reused on a website. GitHub's free LFS allowance is limited (about 1 GB storage and bandwidth at the time of writing, so check current limits). If you outgrow it, keep only `.step` files and drawings in the repo.
-- **Licence:** no licence is set. Add a `LICENSE` file if you want others to be able to reuse the designs; without one, all rights are reserved by default.
-- **Honesty about status:** every project README states what was verified and what was not. Keep that habit.
+<sub>Repository maintenance notes: [docs/MAINTAINING.md](docs/MAINTAINING.md)</sub>

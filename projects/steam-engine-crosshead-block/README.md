@@ -78,4 +78,4 @@ video/      machine-simulation.mp4
 - **STEP**: neutral CAD exchange model for CAM, CAE and CMM programming
 - **STL**: mesh for visualisation and fit-check prototypes
 
-**Oluwatimileyin Oluleye**, CAD Designer: oluwatimileyinoluleye@gmail.com
+**Oluwatimileyin Oluleye**, Enclosure & Product Design Engineer: oluwatimileyinoluleye@gmail.com

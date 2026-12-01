@@ -28,4 +28,4 @@ Design release, Rev A: 3D model, A3 drawing with size tolerances and GD&T, manuf
 
 ## Questions?
 
-**Oluwatimileyin Oluleye**, CAD Designer: oluwatimileyinoluleye@gmail.com
+**Oluwatimileyin Oluleye**, Enclosure & Product Design Engineer: oluwatimileyinoluleye@gmail.com
