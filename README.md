@@ -33,6 +33,7 @@ All models are built in Autodesk Fusion. Each project folder has its own `START-
 | Project | What it is | What you get | Status |
 |---|---|---|---|
 | [Orange Pi Zero 3 Enclosure](projects/orange-pi-zero-3-enclosure/) ([start here](projects/orange-pi-zero-3-enclosure/START-HERE.md)) | Gasketed, print-ready housing with LCD window, card reader, switch and angled vents. | STEP, STL print files, 4-sheet drawing set, specification, assembly guide | Design complete; interference-checked, print files released |
+| [Raspberry Pi 5 Enclosure](projects/raspberry-pi-5-enclosure/) ([start here](projects/raspberry-pi-5-enclosure/START-HERE.md)) | Two-part, support-free case with full port, GPIO, camera and microSD access and a vented lid. | STEP, STL print files, 2-sheet drawing set (PDF, DXF), print-simulation video, specification | Design complete; interference-checked, print files released |
 
 ### Outdoor cabinets
 
