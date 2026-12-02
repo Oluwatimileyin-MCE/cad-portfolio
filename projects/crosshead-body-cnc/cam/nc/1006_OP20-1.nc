@@ -1,0 +1,49 @@
+%
+O01006
+(Using high feed G1 F5000. instead of G0.)
+(T1 D=50. CR=0. - ZMIN=-2. - face mill)
+N10 G90 G94 G17
+N15 G21
+(When using Fusion for Personal Use, the feedrate of rapid)
+(moves is reduced to match the feedrate of cutting moves,)
+(which can increase machining time. Unrestricted rapid moves)
+(are available with a Fusion Subscription.)
+N20 G53 G0 Z0.
+
+(OP20-1 Face -Z)
+N25 T1 M6
+N30 S954 M3
+N35 G17 G90 G94
+N40 G54
+N45 M8
+N50 G1 X136.5 Y-128.831 F5000.
+N55 G0 G43 Z15. H1
+N60 G1 Z5. F572.
+N65 Z3. F286.
+N70 G18 G3 X131.5 Z-2. I-5. K0.
+N75 G1 X129.01
+N80 X-129.01 F572.
+N85 G17 G2 Y-94.012 I0. J17.409
+N90 G1 X129.01
+N95 G3 Y-59.194 I0. J17.409
+N100 G1 X-129.01
+N105 G2 Y-24.375 I0. J17.409
+N110 G1 X129.01
+N115 G3 Y10.444 I0. J17.409
+N120 G1 X-129.01
+N125 G2 Y45.263 I0. J17.409
+N130 G1 X129.01
+N135 G3 Y80.081 I0. J17.409
+N140 G1 X-129.01
+N145 G2 Y114.9 I0. J17.409
+N150 G1 X129.01
+N155 G18 G2 X134.01 Z3. I0. K5.
+N160 G1 Z15.
+
+N165 M5
+N170 M9
+N175 G53 G0 Z0.
+N180 G53 G0 X0. Y0.
+N185 M30
+
+%
