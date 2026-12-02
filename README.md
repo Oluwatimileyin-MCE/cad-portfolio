@@ -32,6 +32,7 @@ All models are built in Autodesk Fusion. Each project folder has its own `START-
 
 | Project | What it is | What you get | Status |
 |---|---|---|---|
+| [Jetson Orin NX Case](projects/jetson-orin-nx-case/) ([start here](projects/jetson-orin-nx-case/START-HERE.md)) | Two-part, print-ready case for the NVIDIA Jetson Orin NX module with module standoffs, connector-edge opening and vented lid. | STEP, Fusion file, STL print files, DXF plans, renders | Design complete; Rev A released |
 | [Orange Pi Zero 3 Enclosure](projects/orange-pi-zero-3-enclosure/) ([start here](projects/orange-pi-zero-3-enclosure/START-HERE.md)) | Gasketed, print-ready housing with LCD window, card reader, switch and angled vents. | STEP, STL print files, 4-sheet drawing set, specification, assembly guide | Design complete; interference-checked, print files released |
 | [Raspberry Pi 5 Enclosure](projects/raspberry-pi-5-enclosure/) ([start here](projects/raspberry-pi-5-enclosure/START-HERE.md)) | Two-part, support-free case with full port, GPIO, camera and microSD access and a vented lid. | STEP, STL print files, 2-sheet drawing set (PDF, DXF), print-simulation video, specification | Design complete; interference-checked, print files released |
 
