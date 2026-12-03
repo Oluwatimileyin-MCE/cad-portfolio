@@ -120,6 +120,7 @@ HEAD = '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a1628'/%3E%3Cpath d='M6 12l10-6 10 6v10l-10 6-10-6z' fill='none' stroke='%2322d3ee' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800;112,900&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script defer data-domain="oluwatimileyin-mce.github.io" src="https://plausible.io/js/script.js"></script>
 <script type="application/ld+json">__LD__</script><style>__CSS__</style></head><body>'''
 
 ld = {"@context":"https://schema.org","@type":"ProfessionalService","name":"Tim Designs","url":SITE,"email":EMAIL,
@@ -171,7 +172,7 @@ FORM = '''<section id="quote" class="sec fade alt"><div class="wrap two"><div><h
 <label>Type of need<select name="need"><option>Electronics enclosure</option><option>Outdoor cabinet</option><option>Consumer product or packaging</option><option>CNC-machined part</option><option>Not sure</option></select></label>
 <label>Quantity<input name="quantity"></label><label>Deadline<input name="deadline"></label>
 <label class="full">Details<textarea name="details" rows="5" required></textarea></label>
-<button class="btn" type="submit">Send request</button><p id="msg" role="status" aria-live="polite"></p><p class="full note">Prefer email? <a href="mailto:__EMAIL__">__EMAIL__</a></p></form></div></section></main>
+<button class="btn" type="submit">Send request</button><p id="msg" role="status" aria-live="polite"></p><p class="full note">Prefer email? <a href="mailto:__EMAIL__">__EMAIL__</a></p><p class="full note">Your details are used only to reply to your request and are not sold or shared. This site counts visits with cookie-free analytics (Plausible).</p></form></div></section></main>
 <footer><div class="wrap"><div class="tb"><div><span>Drawn by</span>Oluwatimileyin Oluleye</div><div><span>Brand</span>Tim Designs</div><div><span>Location</span>Nigeria, working remotely worldwide</div><div><span>Contact</span><a href="mailto:__EMAIL__">__EMAIL__</a></div></div><p>Portfolio designs are samples. Contact me to commission or license them.</p><p><a href="__LI__">LinkedIn</a> · <a href="__REPO__">GitHub repository</a></p></div></footer>
 <div class="mbar"><a class="btn" href="#quote">Request a quote</a></div>'''
 
