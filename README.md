@@ -1,3 +1,11 @@
+<!-- tim-designs-site -->
+# Tim Designs: enclosures that fit your PCB and survive manufacturing
+
+**Live website: https://oluwatimileyin-mce.github.io/cad-portfolio/**
+
+PCB enclosures, outdoor cabinets and manufacturable product design, delivered with STEP files, dimensioned drawings and a specification. Based in Nigeria, working remotely. Portfolio designs are samples; contact me to commission or license them.
+<!-- /tim-designs-site -->
+
 # Enclosure & Product Design Portfolio
 
 **I turn PCBs and prototypes into manufacturable housings.** Electronics enclosures, outdoor sheet-metal cabinets, food packaging and CNC-ready machined parts, delivered with STEP files, dimensioned drawings and a clear specification.
