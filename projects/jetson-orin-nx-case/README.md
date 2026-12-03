@@ -2,7 +2,7 @@
 
 A two-part, 3D-printable protective case for the NVIDIA Jetson Orin NX module, designed in Autodesk Fusion. The case locates the module on four standoffs, opens the SO-DIMM connector edge, and ventilates the module through a slotted lid.
 
-![Isometric view](docs/images/01_iso_top_right.png)
+![Isometric view](docs/images/01_iso_front_right.png)
 
 ## Product details
 
@@ -40,12 +40,12 @@ A two-part, 3D-printable protective case for the NVIDIA Jetson Orin NX module, d
 
 | | |
 |---|---|
-| ![Isometric top right](docs/images/01_iso_top_right.png) | ![Isometric top left](docs/images/02_iso_top_left.png) |
-| ![Isometric bottom right](docs/images/03_iso_bottom_right.png) | ![Isometric bottom left](docs/images/04_iso_bottom_left.png) |
-| ![Interior isometric](docs/images/11_interior_iso.png) | ![Interior plan](docs/images/12_interior_plan.png) |
-| ![Front](docs/images/05_front.png) | ![Back](docs/images/06_back.png) |
-| ![Top](docs/images/07_top.png) | ![Bottom](docs/images/08_bottom.png) |
-| ![Left](docs/images/09_left.png) | ![Right](docs/images/10_right.png) |
+| ![Isometric, front right](docs/images/01_iso_front_right.png)<br>Isometric, front right | ![Isometric, front left](docs/images/02_iso_front_left.png)<br>Isometric, front left |
+| ![Isometric, back right](docs/images/03_iso_back_right.png)<br>Isometric, back right | ![Isometric, back left](docs/images/04_iso_back_left.png)<br>Isometric, back left |
+| ![Underside, isometric](docs/images/05_underside_iso.png)<br>Underside, isometric | ![Top view (vented lid)](docs/images/06_top_view.png)<br>Top view (vented lid) |
+| ![Connector-edge view](docs/images/07_connector_edge_view.png)<br>Connector-edge view | ![Rear view](docs/images/08_rear_view.png)<br>Rear view |
+| ![Left view](docs/images/09_left_view.png)<br>Left view | ![Right view](docs/images/10_right_view.png)<br>Right view |
+| ![Interior, isometric (lid removed)](docs/images/11_interior_iso.png)<br>Interior, isometric (lid removed) | ![Interior plan (lid removed)](docs/images/12_interior_plan.png)<br>Interior plan (lid removed) |
 
 ## Files
 
